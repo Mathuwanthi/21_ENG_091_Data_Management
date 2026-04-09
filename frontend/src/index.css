@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  scroll-behavior: smooth;
+}
+
+* {
+  font-family: 'Lato', sans-serif;
+}
+
+.active hr {
+  @apply block
+}
+
+.bg-primary {
+  @apply bg-[#6C5CE7];
+}
+
+.hover-bg-primary {
+  @apply hover:bg-[#5a4bcf];
+}
+
+.text-primary {
+  @apply text-[#6C5CE7];
+}
+
+.hover-text-primary {
+  @apply hover:text-[#5a4bcf];
+}
+
+.border-primary {
+  @apply border-[#6C5CE7];
+}
+
+.focus-ring-primary {
+  @apply focus:ring-[#6C5CE7];
+}
+
+.bg-gradient {
+  @apply bg-gradient-to-r from-[#6C5CE7] to-[#0984E3];
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-[#6C5CE7] to-[#0984E3] bg-clip-text text-transparent;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-semibold shadow-md text-white bg-gradient-to-r from-[#6C5CE7] to-[#0984E3] transition-all duration-300 ease-in-out;
+}
+
+.btn-primary:hover {
+  @apply from-[#5a4bcf] to-[#076bbd] shadow-lg scale-105;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-semibold shadow-md border border-[#6C5CE7] text-[#6C5CE7] transition-all duration-300 ease-in-out;
+}
+
+.btn-outline:hover {
+  @apply bg-[#6C5CE7] text-white scale-105;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}

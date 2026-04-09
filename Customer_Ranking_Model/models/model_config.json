@@ -1,0 +1,12 @@
+{
+  "model_name": "Ridge Regression",
+  "model_type": "Ridge",
+  "features": [
+    "recency_days",
+    "frequency_per_month",
+    "avg_monthly_monetary",
+    "outstanding",
+    "return_rate",
+    "loyalty_years"
+  ]
+}
